@@ -84,22 +84,22 @@ LAYOUT = """<!doctype html>
         <p>호텔 출신 전문가들이 만드는 서비스 인력 아웃소싱. 객실관리부터 방역까지, 고객의 모든 공간에서 최고의 가치를 만듭니다.</p>
       </div>
       <div class="footer-col">
-        <h4>Menu</h4>
+        <h3>메뉴</h3>
         <ul>{fnav}</ul>
       </div>
       <div class="footer-col">
-        <h4>Contact</h4>
+        <h3>문의</h3>
         <a class="big" href="tel:{tel_raw}">{tel}</a>
         <ul style="margin-top:12px"><li><a href="form.html">온라인 상담 신청</a></li><li><a href="HYP.pptx" download>회사소개서 다운로드</a></li></ul>
-        <h4 style="margin-top:32px">About</h4>
+        <h3 style="margin-top:32px">회사소개</h3>
         <ul><li><a href="company.html#greeting">인사말</a></li><li><a href="company.html#organization">조직도</a></li><li><a href="company.html#history">연혁</a></li><li><a href="company.html#info">회사정보</a></li></ul>
       </div>
       <div class="footer-col">
-        <h4>Locations</h4>
+        <h3>사업장</h3>
         <address><b>서울·경기 본사</b><span>경기도 성남시 수정구 위례광장로 21-9, 1806호 (창곡동, 위례우남역KCC웰츠타워)</span></address>
         <address><b>제주 지점</b><span>제주도 서귀포시 중문상로17번길 52-17</span></address>
         <address><b>강릉 지점</b><span>강원도 강릉시 강릉대로 411, 3층</span></address>
-        <a href="company.html#location" style="display:inline-block;margin-top:14px;color:var(--gold-2)">오시는 길 →</a>
+        <a href="company.html#location" style="display:inline-block;margin-top:14px;color:var(--gold-2)">오시는 길</a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -157,7 +157,7 @@ def build():
             header=meta.get("header", "transparent"),
             site=SITE,
             gnb="".join(f'<a href="{h}">{t}</a>' for h, t, _ in NAV),
-            mnav="".join(f'<a href="{h}">{t}<small>{e}</small></a>' for h, t, e in NAV),
+            mnav="".join(f'<a href="{h}">{t}</a>' for h, t, e in NAV),
             fnav="".join(f'<li><a href="{h}">{t}</a></li>' for h, t, _ in NAV),
             tel=tel, tel_raw=tel.replace("-", ""),
             i_download=ICON["download"], i_phone=ICON["phone"], i_up=ICON["up"], i_arrow=ICON["arrow"],

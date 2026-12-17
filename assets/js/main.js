@@ -7,7 +7,7 @@
 const FORM_ENDPOINT = "";
 const TEL = "031-756-0449";
 
-document.documentElement.classList.remove("no-js");
+document.documentElement.classList.replace("no-js", "js");
 
 document.addEventListener("DOMContentLoaded", () => {
   const header = document.querySelector(".header");
